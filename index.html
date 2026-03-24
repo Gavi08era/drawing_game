@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Scribble Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Left: Drawing Area -->
+        <div class="canvas-area">
+            <h2>Draw Here</h2>
+            <canvas id="board" width="500" height="400"></canvas>
+            <button id="clearBtn">Clear</button>
+        </div>
+
+        <!-- Right: Chat + Players -->
+        <div class="sidebar">
+
+            <div class="players">
+                <h3>Players</h3>
+                <ul id="playerList">
+                    <li>You</li>
+                </ul>
+            </div>
+
+            <div class="chat">
+                <h3>Chat</h3>
+                <div id="messages"></div>
+                <input type="text" id="msgInput" placeholder="Type a guess...">
+                <button id="sendBtn">Send</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

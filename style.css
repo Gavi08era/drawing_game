@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+.canvas-area {
+    flex: 2;
+}
+
+.sidebar {
+    flex: 1;
+}
+
+#board {
+    border: 2px solid black;
+    display: block;
+    margin-bottom: 10px;
+}
+
+#messages {
+    height: 200px;
+    border: 1px solid gray;
+    overflow-y: scroll;
+    margin-bottom: 10px;
+}
